@@ -26,7 +26,7 @@ from PySide import QtCore
 from PySide import QtGui
 
 DEBUG = False
-_statuses = {"FAIL": "FAIL", "SUCCESS": "SUCESS"}
+_statuses = {"FAIL": "FAIL", "SUCCESS": "SUCCESS"}
 STATUS = namedtuple("status", _statuses.keys())(*_statuses)
 
 
@@ -179,13 +179,13 @@ def main():
 
         if step_export and stl_export:
             dialog_type = "info"
-            message = f"Export successfull of:\n{os.path.join(step_folder, doc.Name)}\n"
+            message = f"Export successful of:\n{os.path.join(step_folder, doc.Name)}\n"
             message += f"{os.path.join(stl_folder, doc.Name)}"
 
         else:
             dialog_type = "warning"
             message = f"STEP export status: {STATUS.SUCCESS if step_export else STATUS.FAIL}\n"
-            message = (
+            message += (
                 f"STL export status: {STATUS.SUCCESS if stl_export else STATUS.FAIL}"
             )
 
@@ -195,7 +195,7 @@ def main():
         FreeCAD.open(document_filename)
 
         if dialog_type != "info":
-            overall_dialog_type = "Warning"
+            overall_dialog_type = "warning"
 
         messages.append(message)
 
