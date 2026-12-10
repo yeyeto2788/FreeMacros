@@ -2,6 +2,19 @@
 # -*- coding: utf-8 -*-
 """Export objects into STL and STEP format."""
 
+__Name__ = "Export files"
+__Comment__ = "Export the visible objects of every open document to STEP and STL"
+__Author__ = "yeyeto2788"
+__Version__ = "0.1.0"
+__Date__ = "2026-12-10"
+__License__ = "LGPL-2.1"
+__Web__ = "https://github.com/yeyeto2788/FreeMacros"
+__Wiki__ = "https://github.com/yeyeto2788/FreeMacros#export-files"
+__Help__ = "Open the documents to export and run the macro; files go to STEP and STL folders next to each document"
+__Status__ = "Beta"
+__Requires__ = "FreeCAD >= 0.19"
+__Communication__ = "https://github.com/yeyeto2788/FreeMacros/issues"
+
 import os
 from collections import namedtuple
 
@@ -127,7 +140,7 @@ def create_dialog(msg: str, dialog_type: str):
     else:
         box_type = QtGui.QMessageBox.Information
 
-    diag = QtGui.QMessageBox(box_type, "Error in macro MessageBox", msg)
+    diag = QtGui.QMessageBox(box_type, __Name__, msg)
     diag.setWindowModality(QtCore.Qt.ApplicationModal)
     diag.exec_()
 

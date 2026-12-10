@@ -2,6 +2,19 @@
 # -*- coding: utf-8 -*-
 """Take pictures from views of an object."""
 
+__Name__ = "Take pictures"
+__Comment__ = "Save JPG and PNG images of the active document from several views"
+__Author__ = "yeyeto2788"
+__Version__ = "0.1.0"
+__Date__ = "2026-12-10"
+__License__ = "LGPL-2.1"
+__Web__ = "https://github.com/yeyeto2788/FreeMacros"
+__Wiki__ = "https://github.com/yeyeto2788/FreeMacros#take-pictures"
+__Help__ = "Open the document and run the macro; images go to an Images folder next to the document"
+__Status__ = "Beta"
+__Requires__ = "FreeCAD >= 0.19"
+__Communication__ = "https://github.com/yeyeto2788/FreeMacros/issues"
+
 import os
 
 import FreeCAD

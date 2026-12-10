@@ -51,3 +51,6 @@ Release zip file './release/FreeCADMacros_v0.1.0.zip' created.
 ## Automatic deployment
 
 Still WIP but I'm planning to get the zip release file and place it onto the FreeCAD macro folder.
+## License
+
+The macros are licensed under the [LGPL-2.1](LICENSE), the same license as FreeCAD.

@@ -2,6 +2,19 @@
 # -*- coding: utf-8 -*-
 """Create technical drawing pages based on the objects on the FreeCAD document."""
 
+__Name__ = "Create technical drawing"
+__Comment__ = "Create a TechDraw page with every projection view for each visible body in the document"
+__Author__ = "yeyeto2788"
+__Version__ = "0.1.0"
+__Date__ = "2026-12-10"
+__License__ = "LGPL-2.1"
+__Web__ = "https://github.com/yeyeto2788/FreeMacros"
+__Wiki__ = "https://github.com/yeyeto2788/FreeMacros#create-technical-drawing"
+__Help__ = "Open the document and run the macro; one page is created per visible PartDesign feature"
+__Status__ = "Beta"
+__Requires__ = "FreeCAD >= 0.19"
+__Communication__ = "https://github.com/yeyeto2788/FreeMacros/issues"
+
 import os
 import traceback
 
