@@ -1,6 +1,7 @@
 #! /usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Take pictures from views of an object."""
+
 import os
 
 import FreeCAD

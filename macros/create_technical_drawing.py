@@ -1,6 +1,7 @@
 #! /usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Create technical drawing pages based on the objects on the FreeCAD document."""
+
 import os
 import traceback
 
