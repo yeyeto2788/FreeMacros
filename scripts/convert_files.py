@@ -18,10 +18,11 @@ def main():
         os.makedirs(RELEASE_DIR, exist_ok=True)
 
     macro_files = [
-        file
-        for file in filter(
-            lambda filename: filename != "__init__.py", os.listdir(MACROS_DIR)
-        )
+        entry.name
+        for entry in os.scandir(MACROS_DIR)
+        if entry.is_file()
+        and entry.name.endswith(".py")
+        and entry.name not in {"__init__.py", "template.py"}
     ]
 
     release_macros = list()
