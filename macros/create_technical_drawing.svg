@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Create technical drawing</title>
+  <rect x="6" y="8" width="52" height="48" rx="2" fill="#f7f9fc" stroke="#1f3b57" stroke-width="3"/>
+  <rect x="12" y="14" width="16" height="12" fill="#dce9f5" stroke="#1f3b57" stroke-width="2"/>
+  <rect x="36" y="14" width="16" height="12" fill="#dce9f5" stroke="#1f3b57" stroke-width="2"/>
+  <rect x="12" y="34" width="16" height="12" fill="#dce9f5" stroke="#1f3b57" stroke-width="2"/>
+  <path d="M20 20v8h24v-2M44 20l-4-3v6M20 40v6h16" fill="none" stroke="#1f3b57" stroke-width="2"/>
+  <circle cx="44" cy="40" r="6" fill="none" stroke="#1f3b57" stroke-width="2"/>
+  <path d="M44 34v12M38 40h12" stroke="#1f3b57" stroke-width="2"/>
+</svg>
