@@ -9,6 +9,7 @@ FreeCAD Macros in order to automate some manual processes.
     - [Take pictures](#take-pictures)
   - [Take pictures on `.jpg` and `.png` file format from different cameras perspectives. The images are saved on a `Images` folder within the same directory as the document the pictures are taken from.](#take-pictures-on-jpg-and-png-file-format-from-different-cameras-perspectives-the-images-are-saved-on-a-images-folder-within-the-same-directory-as-the-document-the-pictures-are-taken-from)
   - [Install dependencies for development](#install-dependencies-for-development)
+  - [Create a macro](#create-a-macro)
   - [Generate Macros](#generate-macros)
   - [Automatic deployment](#automatic-deployment)
 ## Available macros
@@ -37,14 +38,31 @@ This step is not mandatory as we'll be heavily using docker for development and 
 - Instantiate the pre-commit plugin
   - `poetry run pre-commit install`
 
+## Create a macro
+
+Copy [`macros/template.py`](macros/template.py) to a new file in `macros/`:
+
+```sh
+cp macros/template.py macros/document_summary.py
+```
+
+Update the metadata at the top (including the name, author, date and help text)
+and replace the example in `main()`. Set `DEBUG = True` for extra messages.
+Keep the file self-contained: each macro runs on its own in FreeCAD.
+
+To try the example, save a copy as `document_summary.FCMacro` in your FreeCAD
+macro directory. In FreeCAD, choose **Macro → Macros**, select the file and
+click **Execute**. The report view shows the active document's label and object
+count, or a warning if no document is open.
+
 ## Generate Macros
 
-As I could see all macro files created on the FreeCAD application are actually renamed python files into `.FCMacro` files. In order to make the conversion is as simple as executing the `./scripts/convert_files.py` script.
-
-For running the script you need at least to install `click` python library by executing `pip install click` on the terminal and a zip folder will be created on the `release` folder within the root directory of this repository.
+With Poetry on your PATH, run the following from the repository root. The script
+uses `poetry version -s` for the archive name and packages each `.py` file in
+`macros/` as a `.FCMacro`, except `__init__.py` and `template.py`.
 
 ```console
-(.venv) yeyeto2788@juan-thinkbook:~/workspace/FreeCADMacros$ ./scripts/convert_files.py 
+$ python scripts/convert_files.py
 Release zip file './release/FreeCADMacros_v0.1.0.zip' created.
 ```
 
